@@ -1,0 +1,35 @@
+{
+    "app_name": "Generic Data Analyzer",
+    
+    "inputs": [
+        {
+            "id": "group_col",
+            "label": "Axe de Regroupement (ex: Produit, Employé)",
+            "keywords": ["prod", "nom", "item", "article", "employe", "client"]
+        },
+        {
+            "id": "var_a",
+            "label": "Variable A (ex: Quantité, Mois)",
+            "keywords": ["qt", "nb", "nombre", "quant", "mois", "duree"]
+        },
+        {
+            "id": "var_b",
+            "label": "Variable B (ex: Prix, Salaire)",
+            "keywords": ["prix", "montant", "salaire", "cout", "unit"]
+        }
+    ],
+
+    "calculations": [
+        {
+            "target": "Total_Result",
+            "formula": "var_a * var_b" 
+        }
+    ],
+
+    "chart": {
+        "x_axis": "group_col",
+        "y_axis": "Total_Result",
+        "title": "Analyse de la Valeur Totale",
+        "color": "#e74c3c"
+    }
+}

@@ -1,0 +1,42 @@
+# Environnement virtuel
+venv/
+env/
+ENV/
+.venv
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# Output générés
+output/
+*.png
+*.jpg
+*.jpeg
+
+# Fichiers de données d'exemple (optionnel - décommentez si vous ne voulez pas versionner les données de test)
+# input/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
