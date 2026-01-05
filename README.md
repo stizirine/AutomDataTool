@@ -242,3 +242,4 @@ Pour toute question ou problème, consultez les logs dans `logs/activity.log` ou
 
 **Développé avec ❤️ en Python**
 
+
